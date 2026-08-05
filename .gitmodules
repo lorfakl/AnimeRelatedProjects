@@ -1,0 +1,9 @@
+[submodule "AnimePanelTooler"]
+	path = AnimePanelTooler
+	url = ./AnimePanelTooler
+[submodule "CringePanels"]
+	path = CringePanels
+	url = ./CringePanels
+[submodule "Unified_Paneling_Engine"]
+	path = Unified_Paneling_Engine
+	url = ./Unified_Paneling_Engine
